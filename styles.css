@@ -151,7 +151,7 @@ a:focus-visible,
 }
 
 .home-page .display-2 {
-    font-size: 16px;
+    font-size: 15px;
     font-weight: 500;
     color: #b9b6e0;
     font-family: 'Poppins', sans-serif;
@@ -168,9 +168,9 @@ a:focus-visible,
 }
 
 .home-page .display-3 {
-    font-size: 15px;
+    font-size: 14px;
     color: #dcdaf3;
-    max-width: 52ch;
+    max-width: 55ch;
     margin: 20px 0 28px;
     text-align: left
 }
@@ -262,8 +262,7 @@ section {
 }
 
 .about-details {
-    text-align: left;
-    padding-right: 80px
+    text-align: justify;
 }
 
 .skills-section {
