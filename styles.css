@@ -246,6 +246,13 @@ section {
     height: auto
 }
 
+.about-section .container {
+    max-width: 1560px;
+    width: calc(100% - 48px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
 .about-section .col-md-5 {
     display: flex;
     justify-content: center
@@ -263,6 +270,7 @@ section {
 
 .about-details {
     text-align: justify;
+    padding-right: 24px;
 }
 
 .skills-section {
